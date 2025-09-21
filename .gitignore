@@ -1,0 +1,40 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+out/
+
+# Visual Studio Code
+.vscode/
+
+# DotNet environment
+*.dotnet-env
+.env
+
+# ASP.NET Core
+wwwroot/lib/
+*.db
+*.sqlite
+*.log
+
+# Node / npm (if you ever add frontend dependencies)
+node_modules/
+
+# NuGet
+*.nupkg
+packages/
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+
+# Others
+*.DS_Store
+*.DS_Store?
+*.thumb
+*.~*
